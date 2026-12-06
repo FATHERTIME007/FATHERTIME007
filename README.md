@@ -10,6 +10,16 @@ I design and direct all of the work below. The resulting assets are created for 
 
 **In progress.** An original music-video project. I developed its visual style and prompt sequences, selected the reference stills, and directed generation of each clip, layer by layer, in Grok Imagine. The plates are then keyed, cleaned, composited, and finished in DaVinci Resolve under my direction. A promo and the main video are in production; neither has been released. The soundtrack is one of my previously released tracks, created as part of the WGEC project.
 
+![Scene 1 (ungraded, work in progress)](images/wgec-scene1-first-frame.jpg)
+
+Scene 1 (ungraded, work in progress)
+
+![Promo 1 (ungraded, work in progress)](images/wgec-promo1-first-frame.jpg)
+
+Promo 1 (ungraded, work in progress)
+
+Soundtrack: [Where Good and Evil Collide](https://open.spotify.com/track/4LvxnqMVNgp467VUC8AKAf)
+
 Also **in progress**:
 
 - An in-house AI editing tool for stills and frames: detect a defect, confirm it, repair only the masked pixels, and prove that nothing outside the mask changed.
