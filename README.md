@@ -2,14 +2,13 @@
 
 Builder and content creator at **Circle 7 Media**, Louisiana, U.S.A.
 
-FATHERTIME is a content creator who directs, in great detail, AI resources for audio and visual content creation according to his original artistic visions.
-
+FATHERTIME is a relatively new content creator who directs, multiple  AI resources for the creation of original audio and visual content.
 He designs and directs all of the work below. The resulting assets are created for Circle 7 Media, which will own them.
 
-## Where Good and Evil Collide
+## WHERE GOOD AND EVIL COLLIDE ##
 
 **In progress.** 
-WHERE GOOD AND EVIL COLLIDE is a METAPHOR delivered as a music video/artistic commentary. It's about the infinite struggle between Good and Evil ethereal forces. Perpetually engaged in combat for controlling influence on Humanitie's Moral trajectories. 
+WHERE GOOD AND EVIL COLLIDE is a METAPHOR delivered as a music video/artistic commentary. It's about the infinite struggle between Good and Evil ethereal forces. Perpetually engaged in combat for controlling influence on Humanity's Moral trajectories. 
 He developed its visual style and prompt sequences, selected the reference stills, and directed generation of each clip, layer by layer, in Grok Imagine. The plates are then keyed, cleaned, composited, and finished in DaVinci Resolve under his direction. A promo and the main video are in production. The soundtrack is one of his previously released tracks, created as part of the WGEC project.
 
 ![Scene 1 (ungraded, work in progress)](images/wgec-scene1-first-frame.jpg)
