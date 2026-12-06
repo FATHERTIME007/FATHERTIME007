@@ -8,7 +8,7 @@ He designs and directs all of the work below. The resulting assets are created f
 
 ## Where Good and Evil Collide
 
-**In progress.** An original music-video project. He developed its visual style and prompt sequences, selected the reference stills, and directed generation of each clip, layer by layer, in Grok Imagine. The plates are then keyed, cleaned, composited, and finished in DaVinci Resolve under his direction. A promo and the main video are in production; neither has been released. The soundtrack is one of his previously released tracks, created as part of the WGEC project.
+**In progress.** An original music-video project. He developed its visual style and prompt sequences, selected the reference stills, and directed generation of each clip, layer by layer, in Grok Imagine. The plates are then keyed, cleaned, composited, and finished in DaVinci Resolve under his direction. A promo and the main video are in production. Neither has been released. The soundtrack is one of his previously released tracks, created as part of the WGEC project.
 
 ![Scene 1 (ungraded, work in progress)](images/wgec-scene1-first-frame.jpg)
 
