@@ -9,7 +9,7 @@ He designs and directs all of the work below. The resulting assets are created f
 
 **In progress.** 
 WHERE GOOD AND EVIL COLLIDE is a METAPHOR delivered as a music video/artistic commentary. It's about the infinite struggle between Good and Evil ethereal forces. Perpetually engaged in combat for controlling influence on Humanity's Moral trajectories. 
-He developed its visual style and prompt sequences, selected the reference stills, and directed generation of each clip, layer by layer, in Grok Imagine. The plates are then keyed, cleaned, composited, and finished in DaVinci Resolve under his direction. A promo and the main video are in production. The soundtrack is one of his previously released tracks, created as part of the WGEC project.
+He developed its visual style and prompt sequences, selected the reference stills, and directed generation of each asset, layer by layer, and animated in Grok Imagine. The plates are then keyed, cleaned, composited, and finished in DaVinci Resolve under his direction. A promo and the main video are currently in production. The soundtrack is a previously released track, created as the first part of the WGEC project. 
 
 ![Scene 1 (ungraded, work in progress)](images/wgec-scene1-first-frame.jpg)
 
