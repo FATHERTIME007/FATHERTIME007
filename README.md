@@ -21,7 +21,7 @@ Also **in progress**:
 
 **In progress — not released.** A VST3 stereo imager (goniometer and mid/side widener), built with the crew, including Steveo and Flint, for use in REAPER. Box-tested; not a released plugin.
 
-**MITCHELL AUDIO LABS Analyzer.** A studio metering app (web/PWA, v1.0.2) with ITU-R BS.1770 loudness (LUFS momentary, short-term, integrated, LRA), true peak, RTA, oscilloscope, goniometer and spectrogram. An analyzer-only VST3 version for REAPER is **in progress**: functional, not yet complete.
+**MITCHELL AUDIO LABS Analyzer.** A studio metering app (web/PWA, v1.0.2) with ITU-R BS.1770 loudness (LUFS momentary, short-term, integrated, LRA), true peak, RTA, oscilloscope, goniometer and spectrogram. An analyzer-only VST3 version for REAPER is **in progress**: functional, not yet complete. A key function of the plugin: it captures all the technical data of the audio it analyzes and generates a report straight from the plugin.
 
 As **FATHERTIME007** I have a published catalog of 37 singles from 2026, including the title track for *Where Good and Evil Collide*.
 
