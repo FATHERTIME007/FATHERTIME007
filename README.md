@@ -1,0 +1,31 @@
+# FATHERTIME
+
+Builder and content creator at **Circle 7 Media**, Louisiana, U.S.A.
+
+FATHERTIME is a content creator who directs, in great detail, AI resources for audio and visual content creation according to his original artistic visions.
+
+I design and direct all of the work below. The resulting assets are created for Circle 7 Media, which will own them.
+
+## Where Good and Evil Collide
+
+**In progress.** An original music-video project. I developed its visual style and prompt sequences, selected the reference stills, and directed generation of each clip, layer by layer, in Grok Imagine. The plates are then keyed, cleaned, composited, and finished in DaVinci Resolve under my direction. A promo and the main video are in production; neither has been released. The soundtrack is one of my previously released tracks, created as part of the WGEC project.
+
+Also **in progress**:
+
+- An in-house AI editing tool for stills and frames: detect a defect, confirm it, repair only the masked pixels, and prove that nothing outside the mask changed.
+- DaVinci Resolve Studio scripts for project, layer, and Fusion 3D setup.
+- Keying and matte-cleanup pipelines used on the WGEC plates.
+- Metadata and chain-of-custody records for each asset, including provenance, hashes, and human decisions.
+
+## Audio
+
+**In progress — not released.** A VST3 stereo imager (goniometer and mid/side widener), built with the crew, including Steveo and Flint, for use in REAPER. Box-tested; not a released plugin.
+
+As **FATHERTIME007** I have a published catalog of 37 singles from 2026, including the title track for *Where Good and Evil Collide*.
+
+- [Spotify](https://open.spotify.com/artist/3rhhnujBDFDmt217ln1atS)
+- [X](https://x.com/FATHERTIME007)
+
+## The WGEC crew
+
+A multi-agent production crew of Grok Bot assistants that I assembled, trained, and direct: Anvil, Caliper, Warden, Lathe, Plumb, Scout, Chisel, Flint, Burin, and Steveo. They carry out compositing, keying, audio, rights, and records work to my design and approval.
