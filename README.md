@@ -8,7 +8,7 @@ He designs and directs all of the work below. The resulting assets are created f
 ## WHERE GOOD AND EVIL COLLIDE ##
 
 **In progress.** 
-WHERE GOOD AND EVIL COLLIDE is a METAPHOR delivered as a music video/artistic commentary. It's about the infinite struggle between Good and Evil ethereal forces. Perpetually engaged in combat for controlling influence on Humanity's Moral trajectories. 
+WHERE GOOD AND EVIL COLLIDE is a music video/artistic commentary. It's portrays the infinite struggle between Good and Evil ethereal forces. perpetually engaged in combat for controlling influence on Humanity's Moral trajectories. 
 I developed its visual style and prompt sequences, selected the reference stills, and directed generation of each asset, layer by layer, and animated in Grok Imagine. The plates are then keyed, cleaned, composited, and finished in DaVinci Resolve under his direction. A promo and the main video are currently in production. The soundtrack is a previously released track, created as the first part of the WGEC project. 
 
 ![Scene 1 (ungraded, work in progress)](images/wgec-scene1-first-frame.jpg)
@@ -23,7 +23,7 @@ Soundtrack: [Where Good and Evil Collide](https://open.spotify.com/track/4LvxnqM
 
 Also **in progress**:
 
-- An in-house AI advanced micro editing tool for stills and frames: detect a defect, confirm it, repair only the masked pixels, and prove that nothing outside the mask changed.
+- An in-house advanced AI powered micro editing tool for stills and frames: detect a defect, confirm it, repair only the  masked pixels, and prove that nothing outside the mask changed.
 - DaVinci Resolve Studio scripts for project, layer, and Fusion 3D setup.
 - Keying and matte-cleanup pipelines used on the WGEC plates.
 - Metadata and chain-of-custody records for each asset, including provenance, hashes, and human decisions.
