@@ -41,3 +41,7 @@ As **FATHERTIME007** I have a published catalog of 37 singles from 2026, includi
 ## The WGEC crew
 
 A multi-agent production crew of Grok Bot assistants that I assembled, trained, and direct: Anvil, Caliper, Warden, Lathe, Plumb, Scout, Chisel, Flint, Burin, and Steveo. They carry out compositing, keying, audio, rights, and records work to my design and approval.
+
+## Other work
+
+**Hard harness groups.** In separate work with a partner, I design "hard harness" groups for specialty applications.
