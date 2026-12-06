@@ -22,7 +22,7 @@ Soundtrack: [Where Good and Evil Collide](https://open.spotify.com/track/4LvxnqM
 
 Also **in progress**:
 
-- An in-house AI editing tool for stills and frames: detect a defect, confirm it, repair only the masked pixels, and prove that nothing outside the mask changed.
+- An in-house AI advanced micro editing tool for stills and frames: detect a defect, confirm it, repair only the masked pixels, and prove that nothing outside the mask changed.
 - DaVinci Resolve Studio scripts for project, layer, and Fusion 3D setup.
 - Keying and matte-cleanup pipelines used on the WGEC plates.
 - Metadata and chain-of-custody records for each asset, including provenance, hashes, and human decisions.
