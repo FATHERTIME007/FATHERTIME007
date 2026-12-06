@@ -38,7 +38,7 @@ As **FATHERTIME007**, he has a published catalog of 37 singles from 2026, includ
 
 - [Spotify](https://open.spotify.com/artist/3rhhnujBDFDmt217ln1atS)
 - [X](https://x.com/FATHERTIME007)
-
+- https://music.youtube.com/channel/UCV6SOOZT2dzdrOl9jT6CIxA?si=mbeyZmI6_floUj4R&drli=1
 ## The WGEC crew
 
 A multi-agent production crew of Grok Bot assistants that he assembled, trained, and directs: Anvil, Caliper, Warden, Lathe, Plumb, Scout, Chisel, Flint, Burin, and Steveo. They carry out compositing, keying, audio, rights, and records work to his design and approval.
