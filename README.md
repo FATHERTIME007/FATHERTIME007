@@ -2,7 +2,7 @@
 
 Builder and content creator at **Circle 7 Media**, Louisiana, U.S.A.
 
-FATHERTIME : I a relatively new content creator who directs, multiple  AI resources for the creation of original audio and visual content.
+FATHERTIME : I am a relatively new content creator who directs, multiple  AI resources for the creation of original audio and visual content.
 He designs and directs all of the work below. The resulting assets are created for Circle 7 Media, which will own them.
 
 ## WHERE GOOD AND EVIL COLLIDE ##
