@@ -45,3 +45,7 @@ A multi-agent production crew of Grok Bot assistants that he assembled, trained,
 ## Other work
 
 **Hard harness groups.** He also designs 'hard harness' groups: purpose-built, tightly structured agent teams for specialty applications. This work is separate from the WGEC crew.
+
+---
+
+© 2026 Circle 7 Media. All rights reserved. Images and audio may not be reused without permission.
