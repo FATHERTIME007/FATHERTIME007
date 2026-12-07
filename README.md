@@ -25,9 +25,9 @@ Soundtrack: [Where Good and Evil Collide](https://open.spotify.com/track/4LvxnqM
 Also **in progress**:
 
 - An in-house advanced AI-powered micro editing tool for stills and frames: detect a defect, confirm it, repair only the masked pixels, and prove that nothing outside the mask changed.
-- DaVinci Resolve Studio scripts for project, layer, and Fusion 3D setup.
+- DaVinci Resolve Studio scripts for project, layer, and Fusion 3D setup: [wgec-resolve-scripts](https://github.com/FATHERTIME007/wgec-resolve-scripts).
 - Keying and matte-cleanup pipelines used on the WGEC plates.
-- Metadata and chain-of-custody records for each asset, including provenance, hashes, and human decisions.
+- Metadata and chain-of-custody records for each asset, including provenance, hashes, and human decisions. The standard is published at [wgec-asset-metadata-standard](https://github.com/FATHERTIME007/wgec-asset-metadata-standard).
 - Five additional WGEC-related promo reels.
 - Creating a crew to design & manage global marketing and advertising campaigns.
 
