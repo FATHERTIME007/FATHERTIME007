@@ -6,6 +6,14 @@ I'm FATHERTIME, a relatively new content creator who directs multiple AI resourc
 
 I design and direct all of the work below. The resulting assets are created for Circle 7 Media, which will own them.
 
+## How I build with Grok
+
+- **I direct a ten-agent Grok Bot crew.** I designed its roles, protocols, quality gates and independent audit myself. It runs real production work, from compositing and keying to audio, rights and records.
+- **I've built a production pipeline around Grok Imagine.** I generate each layer separately, then key, clean and composite it in DaVinci Resolve into finished, cinematic video, with scripts that automate the Resolve setup ([wgec-resolve-scripts](https://github.com/FATHERTIME007/wgec-resolve-scripts)).
+- **I ship.** I have 37 released singles as FATHERTIME007, distributed worldwide through DistroKid, with works registered at ASCAP.
+- **I build provenance into everything.** Every asset carries a 17-field record of who directed it, which tool made it and what it came from ([wgec-asset-metadata-standard](https://github.com/FATHERTIME007/wgec-asset-metadata-standard)). I also archive the Grok share links, prompt sequences and daily chat logs behind each piece, so any published work can be traced back to how it was made.
+- **Where I'm taking it.** Next is finishing the WGEC video and five more promo reels, building an AI micro-editing tool for frame-level repair, completing my audio analyzer plugin, and growing the crew to run full marketing campaigns, all built on Grok.
+
 ## WHERE GOOD AND EVIL COLLIDE ##
 
 **In progress.** 
