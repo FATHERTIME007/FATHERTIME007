@@ -74,6 +74,10 @@ The studio at Circle 7 Media in Louisiana, where the work above is directed and 
 
 **MITCHELL AUDIO LABS Analyzer.** A studio metering web app and PWA (v1.0.2) with ITU-R BS.1770 loudness (LUFS momentary, short-term, integrated, LRA), true peak, RTA, oscilloscope, goniometer and spectrogram.
 
+**Watch the demo (43 seconds, 1080p).**
+
+https://github.com/user-attachments/assets/f04b62c0-a428-473b-9d04-8635386c835e
+
 **VST3 plugin for REAPER (work in progress).** An analyzer-only VST3 version for REAPER is under development. It is not released and is not available for download.
 
 [Download the wallpaper (3840x2160)](https://raw.githubusercontent.com/FATHERTIME007/FATHERTIME007/main/assets/MAL-Analyzer-Wallpaper-3840x2160.jpg)
