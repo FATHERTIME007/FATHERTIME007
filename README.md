@@ -2,14 +2,15 @@
 
 Builder and content creator at **Circle 7 Media**, Louisiana, U.S.A.
 
-FATHERTIME : I am a relatively new content creator who directs, multiple  AI resources for the creation of original audio and visual content.
-He designs and directs all of the work below. The resulting assets are created for Circle 7 Media, which will own them.
+I'm FATHERTIME, a relatively new content creator who directs multiple AI resources to create original audio and visual content.
+
+I design and direct all of the work below. The resulting assets are created for Circle 7 Media, which will own them.
 
 ## WHERE GOOD AND EVIL COLLIDE ##
 
 **In progress.** 
-WHERE GOOD AND EVIL COLLIDE is a music video/artistic commentary. It's portrays the infinite struggle between Good and Evil ethereal forces. perpetually engaged in combat for controlling influence on Humanity's Moral trajectories. 
-I developed its visual style and prompt sequences, selected the reference stills, and directed generation of each asset, layer by layer, and animated in Grok Imagine. The plates are then keyed, cleaned, composited, and finished in DaVinci Resolve under his direction. A promo and the main video are currently in production. The soundtrack is a previously released track, created as the first part of the WGEC project. 
+WHERE GOOD AND EVIL COLLIDE is a music video/artistic commentary. It portrays the infinite struggle between Good and Evil ethereal forces, perpetually engaged in combat for controlling influence on humanity's moral trajectory. 
+I developed its visual style and prompt sequences, selected the reference stills, and directed the generation and animation of each asset, layer by layer, in Grok Imagine. The plates are then keyed, cleaned, composited, and finished in DaVinci Resolve under my direction. A promo and the main video are currently in production. The soundtrack is a previously released track, created as the first part of the WGEC project. 
 
 ![Scene 1 (ungraded, work in progress)](images/wgec-scene1-first-frame.jpg)
 
@@ -23,12 +24,13 @@ Soundtrack: [Where Good and Evil Collide](https://open.spotify.com/track/4LvxnqM
 
 Also **in progress**:
 
-- An in-house advanced AI powered micro editing tool for stills and frames: detect a defect, confirm it, repair only the  masked pixels, and prove that nothing outside the mask changed.
+- An in-house advanced AI-powered micro editing tool for stills and frames: detect a defect, confirm it, repair only the masked pixels, and prove that nothing outside the mask changed.
 - DaVinci Resolve Studio scripts for project, layer, and Fusion 3D setup.
 - Keying and matte-cleanup pipelines used on the WGEC plates.
 - Metadata and chain-of-custody records for each asset, including provenance, hashes, and human decisions.
-- 5 Additional WGEC related promo reels.
-- Creating a crew to design & manage Global marketing and advertising campaigns.
+- Five additional WGEC-related promo reels.
+- Creating a crew to design & manage global marketing and advertising campaigns.
+
 ## Audio
 
 **In progress — not released.** A VST3 stereo imager (goniometer and mid/side widener), built with the crew, including Steveo and Flint, for use in REAPER. Box-tested; not a released plugin.
@@ -39,10 +41,11 @@ As **FATHERTIME007**, I have a published catalog of 37 singles in 2026, includin
 
 - [Spotify](https://open.spotify.com/artist/3rhhnujBDFDmt217ln1atS)
 - [X](https://x.com/FATHERTIME007)
-- https://music.youtube.com/channel/UCV6SOOZT2dzdrOl9jT6CIxA?si=mbeyZmI6_floUj4R&drli=1
+- [YouTube Music](https://music.youtube.com/channel/UCV6SOOZT2dzdrOl9jT6CIxA)
+
 ## The WGEC crew
 
-A multi-agent production crew of Grok Bot assistants that he assembled, trained, and directs: Anvil, Caliper, Warden, Lathe, Plumb, Scout, Chisel, Flint, Burin, and Steveo. They carry out compositing, keying, audio, rights, and records work to his design and approval.
+A multi-agent production crew of Grok Bot assistants that I assembled, trained, and direct: Anvil, Caliper, Warden, Lathe, Plumb, Scout, Chisel, Flint, Burin, and Steveo. They carry out compositing, keying, audio, rights, and records work to my design and approval.
 
 ## Other work
 
