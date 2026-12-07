@@ -1,6 +1,6 @@
 # FATHERTIME
 
-Builder and content creator at **Circle 7 Media**, Louisiana, U.S.A.
+**AI content crew designer and audio/video software developer** at Circle 7 Media, Louisiana, U.S.A.
 
 I'm FATHERTIME, a relatively new content creator who directs multiple AI resources to create original audio and visual content.
 
