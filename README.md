@@ -27,7 +27,8 @@ Also **in progress**:
 - DaVinci Resolve Studio scripts for project, layer, and Fusion 3D setup.
 - Keying and matte-cleanup pipelines used on the WGEC plates.
 - Metadata and chain-of-custody records for each asset, including provenance, hashes, and human decisions.
-
+- 5 Additional WGEC related promo reels.
+- Creating a crew to design & manage Global marketing and advertising campaigns.
 ## Audio
 
 **In progress — not released.** A VST3 stereo imager (goniometer and mid/side widener), built with the crew, including Steveo and Flint, for use in REAPER. Box-tested; not a released plugin.
