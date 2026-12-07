@@ -59,6 +59,25 @@ A multi-agent production crew of Grok Bot assistants that I assembled, trained, 
 
 **Hard harness groups.** I have also designed 'hard harness' groups: purpose-built, tightly structured agent teams for specialty applications. This work is separate from the WGEC crew.
 
+## The studio
+
+<p>
+<img src="assets/studio-straight.jpg" width="49%" alt="The Circle 7 Media studio, straight-on view">
+<img src="assets/studio-angled.jpg" width="49%" alt="The Circle 7 Media studio, angled view">
+</p>
+
+The studio at Circle 7 Media in Louisiana, where the work above is directed and produced.
+
+## Products
+
+![MITCHELL AUDIO LABS Analyzer — Precision Audio Analytics](assets/MAL-Analyzer-Wallpaper.jpg)
+
+**MITCHELL AUDIO LABS Analyzer.** A studio metering web app and PWA (v1.0.2) with ITU-R BS.1770 loudness (LUFS momentary, short-term, integrated, LRA), true peak, RTA, oscilloscope, goniometer and spectrogram.
+
+**VST3 plugin for REAPER (work in progress).** An analyzer-only VST3 version for REAPER is under development. It is not released and is not available for download.
+
+[Download the wallpaper (3840x2160)](https://raw.githubusercontent.com/FATHERTIME007/FATHERTIME007/main/assets/MAL-Analyzer-Wallpaper-3840x2160.jpg)
+
 ---
 
 © 2026 Circle 7 Media. All rights reserved. Images and audio may not be reused without permission.
