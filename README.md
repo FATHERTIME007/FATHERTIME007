@@ -1,49 +1,68 @@
-# FATHERTIME
+<p align="center">
+  <img src="assets/c7m-hourglass-4k-opt3.png" width="100%" alt="Circle 7 Media — Father Time Hourglass, Official Promotional Asset">
+</p>
 
-**AI content crew designer and audio/video software developer** at Circle 7 Media, Louisiana, U.S.A.
+# FATHERTIME007 · Circle 7 Media
 
-I'm FATHERTIME, a relatively new content creator who directs multiple AI resources to create original audio and visual content.
+**Musician, audio engineer, and visual storyteller** — Circle 7 Media, Louisiana, U.S.A.
 
-I design and direct all of the work below. The resulting assets are created for Circle 7 Media, which will own them.
+## About the Studio
 
-## How I build with Grok
+Welcome to the Circle 7 Media content forge. I'm FatherTime007, building several original, mature dark-fantasy universes from the ground up.
 
-- **I direct a ten-agent Grok Bot crew.** I designed its roles, protocols, quality gates and independent audit myself. It runs real production work, from compositing and keying to audio, rights and records.
-- **I've built a production pipeline around Grok Imagine.** I generate each layer separately, then key, clean and composite it in DaVinci Resolve into finished, cinematic video, with scripts that automate the Resolve setup ([wgec-resolve-scripts](https://github.com/FATHERTIME007/wgec-resolve-scripts)).
-- **I ship.** I have 37 released singles as FATHERTIME007, distributed worldwide through DistroKid, with works registered at ASCAP.
-- **I build provenance into everything.** Every asset carries a 17-field record of who directed it, which tool made it and what it came from ([wgec-asset-metadata-standard](https://github.com/FATHERTIME007/wgec-asset-metadata-standard)). I also archive the Grok share links, prompt sequences and daily chat logs behind each piece, so any published work can be traced back to how it was made.
-- **Where I'm taking it.** Next is finishing the WGEC video and five more promo reels, building an AI micro-editing tool for frame-level repair, completing my audio analyzer plugin, and growing the crew to run full marketing campaigns, all built on Grok.
+At the heart of my current project is a timeless, visceral clash between light and darkness, told through original heavy rock and orchestral music, cinematic 3D animation in Unreal Engine, and carefully edited, layered visual productions in DaVinci Resolve. Every project begins in my studio with original songwriting, custom arrangements, and in-house mixing and mastering, then grows into a living, breathing visual world.
 
-## WHERE GOOD AND EVIL COLLIDE ##
+There are no shortcuts or one-click templates here. Modern AI tools serve as an early-stage conceptual instrument, but every frame and every note goes through a hands-on, multi-stage production pipeline, and every detailed asset is kept with a constant record of provenance.
 
-**In progress.** 
-WHERE GOOD AND EVIL COLLIDE is a music video/artistic commentary. It portrays the infinite struggle between Good and Evil ethereal forces, perpetually engaged in combat for controlling influence on humanity's moral trajectory. 
-I developed its visual style and prompt sequences, selected the reference stills, and directed the generation and animation of each asset, layer by layer, in Grok Imagine. The plates are then keyed, cleaned, composited, and finished in DaVinci Resolve under my direction. A promo and the main video are currently in production. The soundtrack is a previously released track, created as the first part of the WGEC project. 
+## Our Stance: AI Under Human Direction
 
-![Scene 1 (ungraded, work in progress)](images/wgec-scene1-first-frame.jpg)
+People are arguing back and forth about AI, and at Circle 7 Media we believe **AI, under intense human direction and involvement, is a groundbreaking resource in content creation and entertainment**. AI is a tool in the creator's chest, never the craftsman: framing, pacing, mood, color, and sound are human decisions, and every piece still passes through hands-on studio work before it ships. Read the full article and join the conversation: [AI Under Human Direction: A Tool in the Creator's Chest](https://www.patreon.com/fathertime007/posts/ai-under-human-178777226)
 
-Scene 1 (ungraded, work in progress)
+## Current Flagship World: *Where Good and Evil Collide*
 
-![Promo 1 (ungraded, work in progress)](images/wgec-promo1-first-frame.jpg)
+*Where Good and Evil Collide* is a music video and artistic commentary. It portrays the infinite struggle between Good and Evil ethereal forces, perpetually engaged in combat for controlling influence on humanity's moral trajectory. I developed its visual style, selected the reference stills, and directed the creation of each asset, layer by layer; the plates are then keyed, cleaned, composited, and finished in DaVinci Resolve under my direction.
 
-Promo 1 (ungraded, work in progress)
+▶ **Watch the promo reel on Patreon:** [WHERE GOOD AND EVIL COLLIDE — Official 1080p Promo Reel](https://www.patreon.com/fathertime007/posts/where-good-and-178639698)
 
-Soundtrack: [Where Good and Evil Collide](https://open.spotify.com/track/4LvxnqMVNgp467VUC8AKAf)
+**Gallery — [WGEC Visual Assets & Wallpaper collection](https://www.patreon.com/collection/2564505)**
 
-Also **in progress**:
+| Official Promotional Asset | Official Modeling Asset | Conceptual Image |
+|:---:|:---:|:---:|
+| [<img src="assets/c7m-hourglass-4k-opt3.png" width="280" alt="4K Father Time Hourglass Wallpaper — Official Promotional Asset">](https://www.patreon.com/fathertime007/posts/free-4k-make-178769901) | [<img src="assets/c7m-demon-portrait-opt3.png" width="280" alt="Demon Portrait — Official Modeling Asset">](https://www.patreon.com/fathertime007/posts/official-asset-5-178769974) | [<img src="assets/c7m-demon-cave-opt3.png" width="280" alt="Demon in the Cave — Conceptual Image">](https://www.patreon.com/fathertime007/posts/conceptual-image-178770018) |
+| **Official Promotional Asset**<br>4K Father Time Hourglass Wallpaper<br>[View on Patreon](https://www.patreon.com/fathertime007/posts/free-4k-make-178769901) | **Official Modeling Asset**<br>Demon Portrait, Character Study for Unreal Engine 5.9<br>[View on Patreon](https://www.patreon.com/fathertime007/posts/official-asset-5-178769974) | **Conceptual Image**<br>Demon in the Cave, Early Visual Direction<br>[View on Patreon](https://www.patreon.com/fathertime007/posts/conceptual-image-178770018) |
 
-- An in-house advanced AI-powered micro editing tool for stills and frames: detect a defect, confirm it, repair only the masked pixels, and prove that nothing outside the mask changed.
-- DaVinci Resolve Studio scripts for project, layer, and Fusion 3D setup: [wgec-resolve-scripts](https://github.com/FATHERTIME007/wgec-resolve-scripts).
-- Keying and matte-cleanup pipelines used on the WGEC plates.
-- Metadata and chain-of-custody records for each asset, including provenance, hashes, and human decisions. The standard is published at [wgec-asset-metadata-standard](https://github.com/FATHERTIME007/wgec-asset-metadata-standard).
-- Five additional WGEC-related promo reels.
-- Creating a crew to design & manage global marketing and advertising campaigns.
+## Studio Stack
 
-## Audio
+- **Unreal Engine 5.9** — custom 3D characters and environments: modeling, worldbuilding, lighting, and animation.
+- **DaVinci Resolve** — multi-layer compositing, keying and matte work, and color grading, finished frame by frame.
+- **REAPER** — original music production, mixing, mastering, and sound design.
+- **Custom in-house audio/video workflow engineering** — studio tools and records built to support the pipeline, including provenance and chain-of-custody records for every asset.
 
-**In progress — not released.** A VST3 stereo imager (goniometer and mid/side widener), built with the crew, including Steveo and Flint, for use in REAPER. Box-tested; not a released plugin.
+## Support & Participate on Patreon
 
-**MITCHELL AUDIO LABS Analyzer.** A studio metering app (web/PWA, v1.0.2) with ITU-R BS.1770 loudness (LUFS momentary, short-term, integrated, LRA), true peak, RTA, oscilloscope, goniometer and spectrogram. An analyzer-only VST3 version for REAPER is **in progress**: functional, not yet complete. A key function of the plugin: it captures all the technical data of the audio it analyzes and generates a report straight from the plugin.
+Circle 7 Media is opening its doors to invite fans and fellow creators not only to support the studio, but to **participate** in the creative experience. All memberships, monthly drops, and member discussions happen on Patreon.
+
+| Membership | Price | What It Includes (delivered on Patreon) |
+|---|---|---|
+| **Free** | $0/mo | Public updates, free wallpaper and concept drops, community polls |
+| **Studio Floor** | $5/mo | Behind-the-scenes studio dispatches, early access, member polls, full native-resolution stills |
+| **Inner Forge** | $10/mo | Everything in Studio Floor, plus exclusive music and audio releases, deep-dive production breakdowns, and direct Studio Q&A |
+| **Architects of the Forge** | $30/mo | Everything in Inner Forge, plus quarterly free production-grade 3D assets, the **Founding Patron — Executive Supporter** on-screen credit (Tier 3 exclusive), monthly trade-secret-safe craft tips and creator dialogue, priority realism previews, and closed-door input on creative milestones |
+
+<p align="center">
+  <a href="https://www.patreon.com/3104647/join"><b>▶ Join Circle 7 Media on Patreon</b></a>
+</p>
+
+## The Studio
+
+<p>
+<img src="assets/studio-straight.jpg" width="49%" alt="The Circle 7 Media studio, straight-on view">
+<img src="assets/studio-angled.jpg" width="49%" alt="The Circle 7 Media studio, angled view">
+</p>
+
+The studio at Circle 7 Media in Louisiana, where this work is directed and produced.
+
+## Music
 
 As **FATHERTIME007**, I have a published catalog of 37 singles in 2026, including the title track for *Where Good and Evil Collide*.
 
@@ -51,37 +70,6 @@ As **FATHERTIME007**, I have a published catalog of 37 singles in 2026, includin
 - [X](https://x.com/FATHERTIME007)
 - [YouTube Music](https://music.youtube.com/channel/UCV6SOOZT2dzdrOl9jT6CIxA)
 
-## The WGEC crew
-
-A multi-agent production crew of Grok Bot assistants that I assembled, trained, and direct: Anvil, Caliper, Warden, Lathe, Plumb, Scout, Chisel, Flint, Burin, and Steveo. They carry out compositing, keying, audio, rights, and records work to my design and approval.
-
-## Other work
-
-**Hard harness groups.** I have also designed 'hard harness' groups: purpose-built, tightly structured agent teams for specialty applications. This work is separate from the WGEC crew.
-
-## The studio
-
-<p>
-<img src="assets/studio-straight.jpg" width="49%" alt="The Circle 7 Media studio, straight-on view">
-<img src="assets/studio-angled.jpg" width="49%" alt="The Circle 7 Media studio, angled view">
-</p>
-
-The studio at Circle 7 Media in Louisiana, where the work above is directed and produced.
-
-## Products
-
-![MITCHELL AUDIO LABS Analyzer — Precision Audio Analytics](assets/MAL-Analyzer-Wallpaper.jpg)
-
-**MITCHELL AUDIO LABS Analyzer.** A studio metering web app and PWA (v1.0.2) with ITU-R BS.1770 loudness (LUFS momentary, short-term, integrated, LRA), true peak, RTA, oscilloscope, goniometer and spectrogram.
-
-**Watch the demo (43 seconds, 1080p).**
-
-https://github.com/user-attachments/assets/f04b62c0-a428-473b-9d04-8635386c835e
-
-**VST3 plugin for REAPER (work in progress).** An analyzer-only VST3 version for REAPER is under development. It is not released and is not available for download.
-
-[Download the wallpaper (3840x2160)](https://raw.githubusercontent.com/FATHERTIME007/FATHERTIME007/main/assets/MAL-Analyzer-Wallpaper-3840x2160.jpg)
-
 ---
 
-© 2026 Circle 7 Media. All rights reserved. Images and audio may not be reused without permission.
+**Copyright & Provenance.** © 2026 Circle 7 Media (C7M). All rights reserved. Full multi-layer Circle 7 Media / WGEC masters, modeling assets, and flagship promotional assets carry their registered provenance notice along the bottom edge: *"© 2026 Circle 7 Media (C7M). Registered, Metadata-Tagged Property [ID: …]. Unauthorized reproduction, distribution, or removal of embedded provenance metadata is strictly prohibited."* Quick editorial illustrations stay clean and unstamped. Images and audio may not be reused without permission.
