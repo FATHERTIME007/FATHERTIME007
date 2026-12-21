@@ -72,4 +72,4 @@ As **FATHERTIME007**, I have a published catalog of 37 singles in 2026, includin
 
 ---
 
-**Copyright & Provenance.** © 2026 Circle 7 Media (C7M). All rights reserved. Full multi-layer Circle 7 Media / WGEC masters, modeling assets, and flagship promotional assets carry their registered provenance notice along the bottom edge: *"© 2026 Circle 7 Media (C7M). Registered, Metadata-Tagged Property [ID: …]. Unauthorized reproduction, distribution, or removal of embedded provenance metadata is strictly prohibited."* Quick editorial illustrations stay clean and unstamped. Images and audio may not be reused without permission.
+**Copyright & Provenance.** © 2026 Circle 7 Media (C7M). All rights reserved. Full multi-layer Circle 7 Media / WGEC masters, modeling assets, and flagship promotional assets carry their registered provenance as embedded file metadata, with clean frames and no visible stamp. Unauthorized reproduction, distribution, or removal of embedded provenance metadata is strictly prohibited. Images and audio may not be reused without permission.
